@@ -4576,5 +4576,11 @@
     "title": "null",
     "url": "https://leetcode.com/problems/null/description",
     "difficulty": "NULL"
+  },
+  {
+    "day": "29-11-2026 22:56 UTC",
+    "title": "Maximize Consecutive Elements in an Array After Modification",
+    "url": "https://leetcode.com/problems/maximize-consecutive-elements-in-an-array-after-modification/description",
+    "difficulty": "HARD"
   }
 ]
