@@ -4588,5 +4588,11 @@
     "title": "null",
     "url": "https://leetcode.com/problems/null/description",
     "difficulty": "NULL"
+  },
+  {
+    "day": "02-12-2026 14:12 UTC",
+    "title": "Substring With Largest Variance",
+    "url": "https://leetcode.com/problems/substring-with-largest-variance/description",
+    "difficulty": "HARD"
   }
 ]
