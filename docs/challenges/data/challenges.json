@@ -4594,5 +4594,11 @@
     "title": "Substring With Largest Variance",
     "url": "https://leetcode.com/problems/substring-with-largest-variance/description",
     "difficulty": "HARD"
+  },
+  {
+    "day": "03-12-2026 18:32 UTC",
+    "title": "Minimum Partition Score",
+    "url": "https://leetcode.com/problems/minimum-partition-score/description",
+    "difficulty": "HARD"
   }
 ]
