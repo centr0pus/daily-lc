@@ -4678,5 +4678,11 @@
     "title": "null",
     "url": "https://leetcode.com/problems/null/description",
     "difficulty": "NULL"
+  },
+  {
+    "day": "17-12-2026 20:51 UTC",
+    "title": "Smallest Palindromic Rearrangement II",
+    "url": "https://leetcode.com/problems/smallest-palindromic-rearrangement-ii/description",
+    "difficulty": "HARD"
   }
 ]
