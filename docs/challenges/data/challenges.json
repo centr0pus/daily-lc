@@ -4726,5 +4726,11 @@
     "title": "null",
     "url": "https://leetcode.com/problems/null/description",
     "difficulty": "NULL"
+  },
+  {
+    "day": "25-12-2026 21:43 UTC",
+    "title": "Concatenated Divisibility",
+    "url": "https://leetcode.com/problems/concatenated-divisibility/description",
+    "difficulty": "HARD"
   }
 ]
