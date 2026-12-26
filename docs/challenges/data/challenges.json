@@ -4732,5 +4732,11 @@
     "title": "Concatenated Divisibility",
     "url": "https://leetcode.com/problems/concatenated-divisibility/description",
     "difficulty": "HARD"
+  },
+  {
+    "day": "26-12-2026 20:32 UTC",
+    "title": "Count Substrings That Can Be Rearranged to Contain a String II",
+    "url": "https://leetcode.com/problems/count-substrings-that-can-be-rearranged-to-contain-a-string-ii/description",
+    "difficulty": "HARD"
   }
 ]
