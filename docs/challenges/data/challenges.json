@@ -4738,5 +4738,11 @@
     "title": "Count Substrings That Can Be Rearranged to Contain a String II",
     "url": "https://leetcode.com/problems/count-substrings-that-can-be-rearranged-to-contain-a-string-ii/description",
     "difficulty": "HARD"
+  },
+  {
+    "day": "27-12-2026 21:10 UTC",
+    "title": "null",
+    "url": "https://leetcode.com/problems/null/description",
+    "difficulty": "NULL"
   }
 ]
